@@ -1,0 +1,17 @@
+# Rust build outputs
+target/
+**/target/
+
+# Editor and IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Debug artifacts
+*.pdb
+*.dSYM/
